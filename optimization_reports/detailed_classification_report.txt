@@ -1,0 +1,14 @@
+              precision    recall  f1-score   support
+
+   Idle/Walk     0.9752    0.9167    0.9450     51588
+      Sprint     0.9087    0.9283    0.9184     11833
+        Jump     0.6228    0.7720    0.6894      2579
+    Interact     0.4003    0.8441    0.5430      1020
+     Ability     0.1860    0.4269    0.2591       335
+      Attack     0.1773    0.7176    0.2844       216
+
+    accuracy                         0.9090     67571
+   macro avg     0.5450    0.7676    0.6066     67571
+weighted avg     0.9349    0.9090    0.9190     67571
+
+Best Params: {'class_weight': 'balanced_subsample', 'max_depth': 18, 'min_samples_split': 10, 'n_estimators': 100}
