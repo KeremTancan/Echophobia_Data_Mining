@@ -1,0 +1,16 @@
+=== HUNTER LEAK-FREE FINAL RANDOM FOREST ===
+Params: n_estimators=80, max_depth=16, min_samples_leaf=4
+Stratified Acc: 0.7965 | F1w: 0.8048 | F1m: 0.5446
+Unseen-Match Acc: 0.6621 | F1w: 0.6700
+
+              precision    recall  f1-score   support
+
+   Idle/Walk     0.9492    0.7965    0.8661     15672
+      Sprint     0.5956    0.8906    0.7138      5010
+        Jump     0.3813    0.4005    0.3907       814
+     Ability     0.6522    0.1613    0.2586       186
+      Attack     0.3972    0.6528    0.4939       216
+
+    accuracy                         0.7965     21898
+   macro avg     0.5951    0.5803    0.5446     21898
+weighted avg     0.8392    0.7965    0.8048     21898
